@@ -1,0 +1,14 @@
+{
+  "name": "Verificar épicos e alertar no Slack",
+  "nodes": [],
+  "connections": {},
+  "active": false,
+  "settings": {},
+  "tags": [
+    "jira",
+    "slack",
+    "épico",
+    "automação"
+  ],
+  "versionId": "1"
+}
